@@ -5,9 +5,9 @@ import Link from "next/link";
 
 const navLinks = [
   { label: "Articles", href: "/articles" },
+  { label: "Tools", href: "/tools" },
   { label: "Course", href: "/course" },
   { label: "Community", href: "/community" },
-  { label: "Newsletter", href: "#newsletter" },
 ];
 
 export default function Header() {
